@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Tiwari – Frontend Developer (UI/UX)</title>
+<meta name="description" content="Lucky Tiwari is a frontend developer who designs interfaces in Figma and ships them in React, JavaScript, HTML5, CSS3 and Bootstrap.">
+<meta name="theme-color" content="#14161c">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t;document.documentElement.dataset.bsTheme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="navbar navbar-expand-lg site-nav fixed-top" id="nav" aria-label="Primary">
+  <div class="container">
+    <a class="navbar-brand logo" href="#top" aria-label="Lucky Tiwari, home">Lucky<span> </span>Tiwari</a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to light theme"></button>
+      <button class="icon-btn burger d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span></button>
+    </div>
+    <div class="collapse navbar-collapse order-lg-2" id="menu">
+      <ul class="navbar-nav ms-lg-auto me-lg-3 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item mt-3 mt-lg-0"><a class="btn btn-accent btn-sm" href="luckytiwari.pdf" download>Download resume</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<section class="hero container d-flex align-items-center" id="top">
+  <div class="row align-items-center gy-5 gx-lg-5 w-100">
+    <div class="col-lg-6 hero__copy">
+      <p class="status"><i></i> Open to frontend roles</p>
+      <h1>Lucky<br>Tiwari</h1>
+      <p class="role">Frontend Developer • UI/UX</p>
+      <p class="intro">I design interfaces in Figma and build them in React, JavaScript, HTML5 and CSS3: responsive layouts, form validation, API integration and live data updates.</p>
+      <div class="d-flex flex-wrap gap-2 mt-4">
+        <a class="btn btn-accent" href="#projects">View projects</a>
+        <a class="btn btn-line" href="assets/Lucky-Tiwari-Resume.pdf" download>Download resume</a>
+        <a class="btn btn-line" href="#contact">Get in touch</a>
+      </div>
+      <dl class="stats d-flex flex-wrap">
+        <div><dt>8.43</dt><dd>B.Tech CGPA</dd></div>
+        <div><dt>2029</dt><dd>Global rank, TCS CodeVita 13</dd></div>
+        <div><dt>61.6%</dt><dd>Model accuracy, MoodBite AI</dd></div>
+      </dl>
+    </div>
+
+    <div class="col-lg-6">
+      <figure class="stage" aria-label="Design to code preview of the MoodBite AI interface">
+        <div class="stage__bar">
+          <span>MoodBite / Result</span>
+          <div class="seg" role="group" aria-label="Preview mode">
+            <button type="button" data-mode="design" aria-pressed="true">Design</button>
+            <button type="button" data-mode="code" aria-pressed="false">Code</button>
+          </div>
+        </div>
+        <div class="frame" id="frame" data-mode="design">
+          <div class="frame__design">
+            <p class="mock-k">Detected mood</p>
+            <p class="mock-h">Tired but hopeful</p>
+            <div class="mock-meter"><span></span></div>
+            <ul class="mock-list">
+              <li><b>Masala chai</b><em>Warm, light</em></li>
+              <li><b>Veg khichdi</b><em>Comfort</em></li>
+              <li><b>Fruit bowl</b><em>Fresh</em></li>
+            </ul>
+            <span class="mock-btn">Try again</span>
+          </div>
+          <pre class="frame__code" tabindex="0" aria-label="React code for the result card"><code>function Result({ mood, foods }) {
+  return (
+    &lt;section className="result"&gt;
+      &lt;h2&gt;{mood.label}&lt;/h2&gt;
+      &lt;Meter value={mood.score} /&gt;
+      &lt;ul&gt;
+        {foods.map(f =&gt; (
+          &lt;li key={f.id}&gt;{f.name}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/section&gt;
+  );
+}</code></pre>
+          <i class="h h--tl"></i><i class="h h--tr"></i><i class="h h--bl"></i><i class="h h--br"></i>
+        </div>
+        <figcaption>Same component, two views. Sketched in Figma, built in React.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec container" id="about">
+  <h2 class="sec__t">About</h2>
+  <div class="row g-4 gx-lg-5 align-items-center">
+    <div class="col-md-5 col-lg-4 d-flex justify-content-center">
+      <figure class="photo">
+        <div class="photo__img"><img src="lucky.jpg" width="720" height="900" loading="lazy" alt="Lucky Tiwari standing at a mountain viewpoint with prayer flags behind him"></div>
+      </figure>
+    </div>
+    <div class="col-md-7 col-lg-8">
+      <p class="big">I care about the gap between a design file and a working page, and I like closing it myself.</p>
+      <div class="prose">
+        <p>I prototype in Figma, Canva and Google Stitch, then turn those designs into code with dynamic components, form validation, REST API integration and real-time updates.</p>
+        <p>I work with Git, GitHub and Postman every day, and I'm comfortable with data structures, algorithms and OOP, so the interfaces I build are meant to stay maintainable as they grow.</p>
+      </div>
+      <a class="btn btn-line mt-4" href="luckytiwari.pdf" download>Download resume (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec container" id="skills">
+  <h2 class="sec__t">Technical skills</h2>
+  <div class="row g-4">
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>UI and frontend</h3><ul>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>ReactJS</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>JavaScript</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:95"><div class="bar__top"><span>HTML5</span><b data-count="95">95%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:90"><div class="bar__top"><span>CSS3</span><b data-count="90">90%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>Bootstrap 5</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>Design tools</h3><ul>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Figma</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>Canva</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:75"><div class="bar__top"><span>Google Stitch</span><b data-count="75">75%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Wireframing</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Prototyping</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>UI engineering</h3><ul>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>Interactive components</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>Form validation</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>REST API integration</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:75"><div class="bar__top"><span>Real-time data updates</span><b data-count="75">75%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>Developer tools</h3><ul>
+          <li class="bar" style="--v:85"><div class="bar__top"><span>Git and GitHub</span><b data-count="85">85%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Postman</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:90"><div class="bar__top"><span>VS Code</span><b data-count="90">90%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:65"><div class="bar__top"><span>jQuery</span><b data-count="65">65%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>Deployment</h3><ul>
+          <li class="bar" style="--v:90"><div class="bar__top"><span>GitHub Pages</span><b data-count="90">90%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Netlify</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Vercel</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:65"><div class="bar__top"><span>Google Cloud</span><b data-count="65">65%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+      <div class="col-12 col-md-6">
+        <article class="sk h-100"><h3>Fundamentals</h3><ul>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>Data structures and algorithms</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:80"><div class="bar__top"><span>OOP</span><b data-count="80">80%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:75"><div class="bar__top"><span>Python</span><b data-count="75">75%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+          <li class="bar" style="--v:55"><div class="bar__top"><span>Node.js (basic)</span><b data-count="55">55%</b></div><div class="bar__track" role="presentation"><i></i></div></li>
+        </ul></article>
+      </div>
+  </div>
+  <p class="note">Bars show my own estimate of confidence in each skill.</p>
+</section>
+
+<section class="sec container" id="projects">
+  <h2 class="sec__t">Selected projects</h2>
+  <article class="proj">
+    <div class="row g-4 gx-lg-5">
+      <div class="col-lg-4 proj__meta">
+        <h3>MoodBite AI</h3><p>AI-powered food recommendation</p>
+        <ul class="tags tags--sm"><li>ReactJS</li><li>REST API</li><li>Python</li><li>OpenCV</li><li>Google Cloud</li></ul>
+      </div>
+      <div class="col-lg-8 proj__body">
+        <a class="shot" href="https://moodbiteai.vercel.app" target="_blank" rel="noopener" aria-label="Open the MoodBite AI live demo in a new tab">
+          <span class="shot__bar"><i></i><i></i><i></i><em>moodbiteai.vercel.app</em></span>
+          <img src="moodbite.png" width="1400" height="705" loading="lazy" alt="MoodBite AI result screen showing a Hyderabadi veg dum biryani recommendation with a 98% mood match and scoring breakdown">
+        </a>
+        <ul class="points">
+          <li>Built the ReactJS frontend for a web app that recommends food based on the user's facial emotion.</li>
+          <li>Connected the frontend to a Python and OpenCV backend through REST APIs.</li>
+          <li>Deployed on Google Cloud. The model reaches 61.6% prediction accuracy.</li>
+        </ul>
+        <div class="d-flex flex-wrap gap-2 gap-md-4">
+          <a class="link" href="https://moodbiteai.vercel.app" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="link" href="https://github.com/luckytiwari46/MoodBite.Ai" target="_blank" rel="noopener">View on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article class="proj">
+    <div class="row g-4 gx-lg-5">
+      <div class="col-lg-4 proj__meta">
+        <h3>Library Management System</h3><p>PHP and MySQL web app</p>
+        <ul class="tags tags--sm"><li>PHP</li><li>MySQL</li><li>Auth</li></ul>
+      </div>
+      <div class="col-lg-8 proj__body">
+        <ul class="points">
+          <li>Developed user-facing modules for book search, issue, return and membership management.</li>
+          <li>Added form validation, user authentication and role-based access to keep workflows clear and error-free.</li>
+          <li>Built reporting features that automate library operations and reduce manual effort.</li>
+        </ul>
+        <a class="link" href="https://github.com/luckytiwari46/library_management2" target="_blank" rel="noopener">View on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="sec container" id="experience">
+  <h2 class="sec__t">Experience</h2>
+  <ol class="tl">
+    <li class="row"><time class="col-md-3">10 Oct 2026 – 16 Dec 2026</time><div class="col-md-9 ps-md-3"><h3>Network and Security Intern</h3><p class="org">Acxiom Consulting Private Limited</p><p class="loc">D-26, D Block, Sector 6, Noida, Uttar Pradesh 201301 · Paid internship (stipend)</p>
+      <ul class="points">
+        <li>Practised Microsoft SQL Server Management Studio (SSMS): writing SQL queries, configuring database connectivity and managing user access.</li>
+        <li>Learned authentication and authorization concepts, including user permissions, access control and security practices.</li>
+        <li>Troubleshot technical issues across enterprise systems, including connectivity and remote access.</li>
+        <li>Gained exposure to Windows Server, virtual machines and enterprise networking (LAN, WAN, DNS, DHCP, VPN).</li>
+      </ul></div></li>
+    <li class="row"><time class="col-md-3">Oct 2024 – Mar 2025</time><div class="col-md-9 ps-md-3"><h3>Data Science and AI/ML Intern</h3><p class="org">YBI Foundation</p><p>Worked with data visualization on real-world datasets to present insights clearly.</p></div></li>
+    <li class="row"><time class="col-md-3">Oct 2021 – Nov 2021</time><div class="col-md-9 ps-md-3"><h3>PHP Development Intern</h3><p class="org">SMPS Innovations Electronics Pvt. Ltd</p><p>Developed dynamic web pages using PHP and MySQL.</p></div></li>
+  </ol>
+</section>
+
+<section class="sec container" id="education">
+  <h2 class="sec__t">Education</h2>
+  <ol class="tl">
+    <li class="row"><time class="col-md-3">July 2023 – June 2026</time><div class="col-md-9 ps-md-3"><h3>B.Tech, Computer Science and Engineering</h3><p class="org">Shri Ramswaroop Memorial College of Engineering and Management</p><p class="score">CGPA 8.43 / 10</p></div></li>
+    <li class="row"><time class="col-md-3">Aug 2019 – Sep 2022</time><div class="col-md-9 ps-md-3"><h3>Diploma, Computer Science</h3><p class="org">Maharana Pratap Polytechnic College, Gorakhpur</p><p class="score">84 / 100</p></div></li>
+    <li class="row"><time class="col-md-3">Intermediate (Class 12)</time><div class="col-md-9 ps-md-3"><h3>Intermediate, PCM</h3><p class="org">Nehru Inter College, Bichia Railway Colony, Gorakhpur, Uttar Pradesh</p><p class="score">69 / 100</p></div></li>
+    <li class="row"><time class="col-md-3">High school (Class 10)</time><div class="col-md-9 ps-md-3"><h3>High School, PCM</h3><p class="org">Nehru Inter College, Bichia Railway Colony, Gorakhpur, Uttar Pradesh</p><p class="score">76 / 100</p></div></li>
+  </ol>
+</section>
+
+<section class="sec container" id="achievements">
+  <h2 class="sec__t">Achievements and certifications</h2>
+  <div class="row g-4 gx-lg-5 ach">
+    <div class="col-md-6 ach__big"><strong>2029</strong><span>Global rank in TCS CodeVita Season 13, a measure of problem-solving under time pressure.</span></div>
+    <ul class="col-md-6 ach__list">
+      <li><b>IBM certifications</b>Python 101 for Data Science, Big Data 101, IBM Cloud Essentials</li>
+      <li><b>IIT Kanpur</b>Participated in the Open Source Conference (OOSC)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec container contact" id="contact">
+  <h2 class="sec__t">Contact</h2>
+  <p class="big">Have a frontend role or project in mind? Send me a message.</p>
+  <div class="d-flex flex-wrap gap-2 mt-4 actions">
+    <a class="btn btn-accent" href="mailto:luckytiwari.stnt@gmail.com">luckytiwari.stnt@gmail.com</a>
+    <button class="btn btn-line" id="copy" type="button">Copy email</button>
+    <a class="btn btn-line" href="luckytiwari.pdf" download>Download resume</a>
+    <span class="visually-hidden" id="copy-live" role="status" aria-live="polite"></span>
+  </div>
+  <ul class="links d-flex flex-wrap">
+    <li><a href="https://www.linkedin.com/in/tiwarilucky" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/luckytiwari46" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="tel:+918546020590">854-6020-590</a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container d-flex flex-wrap justify-content-between gap-2"><p class="mb-0">© <span id="yr">2026</span> Lucky Tiwari. Built with HTML, CSS, Bootstrap 5 and vanilla JavaScript.</p><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
